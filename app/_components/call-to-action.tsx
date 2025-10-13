@@ -13,7 +13,7 @@ export default function CallToAction() {
             Organize your thoughts, jot down ideas, and stay productive — all in one simple app.
           </p>
             <Button asChild size="lg" className='m-8'>
-              <Link href="/register">
+              <Link href="/signup">
                 <span>Get Started</span>
               </Link>
             </Button>
